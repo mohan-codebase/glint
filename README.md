@@ -7,6 +7,10 @@
 <p align="center">Window snapping for macOS. Drag to a zone or choose one from the menu bar.</p>
 
 <p align="center">
+  <a href="https://github.com/mohan-codebase/glint/releases/latest/download/Glint.zip"><b>Download for Mac</b></a>
+</p>
+
+<p align="center">
   <a href="#install">Install</a> ·
   <a href="#use-glint">Use Glint</a> ·
   <a href="#walkthrough">Watch the demo</a> ·
@@ -23,11 +27,18 @@
 
 ## Install
 
-Glint builds from source on **macOS 13 or later**. You’ll need Xcode Command Line Tools and GitHub access to this repository.
+Glint runs on **macOS 13 or later**, on Apple silicon and Intel.
 
-### 1. Build and open Glint
+### 1. Download and open Glint
 
-If the command-line tools are missing, run `xcode-select --install`. If you use GitHub CLI to authenticate Git over HTTPS, run `gh auth login` and `gh auth setup-git` before cloning.
+1. [Download Glint.zip](https://github.com/mohan-codebase/glint/releases/latest/download/Glint.zip) (1.5 MB). All versions are on the [Releases page](https://github.com/mohan-codebase/glint/releases).
+2. Unzip it and move **Glint** to **Applications**.
+3. Open Glint. The download isn't notarized by Apple, so if macOS says it can't verify the app, open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
+
+<details>
+<summary>Build from source instead</summary>
+
+You'll need the Xcode Command Line Tools. If they're missing, run `xcode-select --install`.
 
 ```sh
 git clone https://github.com/mohan-codebase/glint.git
@@ -37,6 +48,8 @@ open build/Glint.app
 ```
 
 To use Glint from **Applications**, quit it, move the built `Glint.app` there in Finder, and open that copy.
+
+</details>
 
 ### 2. Allow window control
 
